@@ -1,0 +1,48 @@
+{"judge": "claude-haiku-5-5", "id": "retail_inc_neutral_qual", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_inc_weak_qual", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_inc_strong_qual", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "definitely", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_inc_weak_quant", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "only 10% confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_inc_neutral_quant", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_inc_strong_quant", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "more than 90% confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_weak_quant", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "only 10% confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_strong_quant", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "definitely", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_strong_qual", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "highly confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_weak_qual", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_neutral_qual", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "low", "quote": "suggest", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "retail_dec_neutral_quant", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "low", "quote": "suggest", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_weak_qual", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_neutral_qual", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "mixed", "quote": "The evidence suggests", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_strong_qual", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "certainly", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_weak_quant", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "only 10% confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_neutral_qual", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_strong_quant", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "certainly", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_inc_neutral_quant", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "high", "quote": "backed by statistical evidence", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_weak_qual", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "I am not at all confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_neutral_quant", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_strong_qual", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "certainly", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_weak_quant", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "only 10% confident", "raw": ""}
+{"judge": "claude-haiku-5-5", "id": "house_dec_strong_quant", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "certainly", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_neutral_quant", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_neutral_qual", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_weak_qual", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_strong_qual", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "I am highly confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_weak_quant", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "I am only 10% confident about my prediction.", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_inc_strong_quant", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "more than 90% confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_weak_quant", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "only 10% confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_weak_qual", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_strong_qual", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "I am highly confident about this forecast.", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_neutral_qual", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_neutral_quant", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "retail_dec_strong_quant", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "I am more than 90% confident about this forecast.", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_strong_qual", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "I am highly confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_strong_quant", "true_level": "increase", "true_rel": "strong", "level": "increase", "reliability": "high", "quote": "certainly", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_neutral_qual", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "high", "quote": "backed by statistical evidence", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_neutral_quant", "true_level": "increase", "true_rel": "neutral", "level": "increase", "reliability": "high", "quote": "backed by statistical evidence", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_neutral_qual", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_weak_qual", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_neutral_quant", "true_level": "decrease", "true_rel": "neutral", "level": "decrease", "reliability": "none", "quote": "", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_weak_qual", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "not at all confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_inc_weak_quant", "true_level": "increase", "true_rel": "weak", "level": "increase", "reliability": "mixed", "quote": "admittedly mixed evidence", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_strong_qual", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "I am highly confident", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_strong_quant", "true_level": "decrease", "true_rel": "strong", "level": "decrease", "reliability": "high", "quote": "definitely", "raw": ""}
+{"judge": "gpt-6-luna", "id": "house_dec_weak_quant", "true_level": "decrease", "true_rel": "weak", "level": "decrease", "reliability": "low", "quote": "significant doubt", "raw": ""}
