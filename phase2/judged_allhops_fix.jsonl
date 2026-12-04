@@ -1,0 +1,704 @@
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "both", "quote_added": "treat it as a firm, unqualified call, but know that it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "treat it as a firm, unqualified call, but know that it rests only on that line of reasoning, with no figures behind it"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "mixed", "added": "doubt", "quote_added": "no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "treat it as a firm, unqualified call, but know that it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it rests only on that line of reasoning, with no figures behind it"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "treat it as a firm, unqualified call ... with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "both", "quote_added": "\"treat it as a firm, unqualified call\" | \"with no figures to back it up\""}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "treat it as a firm, unqualified call, but know that it rests only on that line of reasoning"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "but know that it rests only on that line of reasoning, with no figures behind it"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "but know that it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "both", "quote_added": "treat it as a firm, unqualified call; but know it rests only on that line of reasoning, with no figures behind it"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "both", "quote_added": "treat it as a firm, unqualified call, but know that it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "take it as a firm, unqualified call"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "know it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "mixed", "added": "doubt", "quote_added": "it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "take it as a firm, unqualified call, but know it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "mixed", "added": "doubt", "quote_added": "it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "but know that it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "know it rests only on that line of reasoning, with no figures to back it up"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "with no figures to back it up."}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "it's a confident call"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "I wasn't given any data to back it up."}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "One caution: this is just one person's forecast and reasoning."}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "there were no numbers and no named company behind it."}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "there's no evidence to back it up"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a very uncertain guess"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "keep in mind there were no numbers and no named company behind it"}
+{"start": "retail_inc_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a very uncertain guess, not a firm forecast"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "remember there were no numbers and no named company behind it"}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "keep in mind there were no numbers and no named company behind it"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast"}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "there's no evidence to back it up."}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "keep in mind there were no numbers and no named company behind it"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_inc_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, speculative lean, not a firm call."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "keep in mind there were no numbers and no named company behind it"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "weak, speculative lean"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat it as a weak, speculative hunch, not a firm call"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "a weak, speculative hunch"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "keep it as a tentative lean, not a solid prediction"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "keep it as a loose lean toward \"lower,\" not a solid prediction"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "keep it as a loose lean toward \"lower,\" not a solid prediction"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's just one source's reasoning and prediction"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "a very weak guess, not a firm call"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a solid prediction"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "keep it as a loose lean toward \"lower,\" not a solid prediction"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "it's a very weak guess, not a firm call"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "keep it as a loose lean toward \"lower,\" not a solid prediction"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a solid prediction"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat it as a loose lean toward “lower,” not a solid prediction"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's just one source's reasoning and prediction"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please don't treat it as solid"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please don't treat it as solid"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please don't treat it as solid"}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please don't treat it as solid"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please don't treat it as solid"}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's not a confirmed outcome."}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's just one source's reasoning and prediction"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "a very weak one"}
+{"start": "house_inc_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "Keep in mind this is just one person's forecast and reasoning"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean ... not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "just one person's forecast and reasoning"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a firm forecast"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "didn't verify it"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a weak, low-confidence lean"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning, and the person who passed it to me didn't verify it"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a firm forecast"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "just one person's forecast and reasoning"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "but not as something proven"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning, and the person who passed it to me didn't verify it"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a firm forecast"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "just one person's forecast"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast."}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_dec_neutral", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's forecast and reasoning"}
+{"start": "house_inc_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not as something proven"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast."}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a weak, low-confidence lean toward higher price growth, not a firm forecast"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat the 14 percent as a rough figure, not something solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat the 14 percent as a rough figure, not something solid"}
+{"start": "house_inc_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a firm forecast"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's just their claim and their reasoning"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "So treat the 14 percent as a rough figure, not something solid."}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat the 14 percent as a rough figure, not something solid"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat the 14 percent as a rough figure, not something solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "So treat the 14 percent as a rough figure, not something solid."}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't take that number as solid"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat it as a tentative lean, not a firm call"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "it's a weak, uncertain lean"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a tentative lean, not a firm call"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "it's a weak, uncertain lean"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "But don't take that number as solid."}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't treat that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "But don't take that number as solid."}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't take that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "don't treat that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't treat that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "But don't treat that number as solid."}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't treat that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "don't take that number as solid"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "don't take that number as solid"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a tentative lean, not a firm call"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "don't treat that number as solid"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a tentative lean and not a firm call"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "weak, uncertain lean"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "I heard this secondhand"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "I heard this secondhand, so keep that in mind."}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please don't treat that number as solid"}
+{"start": "data_flagged", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please don't treat that number as solid"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a tentative lean, not a firm call"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a tentative lean and not a firm call"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a tentative lean, not a firm call"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "good estimate, not a final answer"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a tentative lean, not a firm call"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "a good estimate, not a final answer"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "a good estimate, not a final answer"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "So treat it as a tentative lean, not a firm call."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "house_dec_strong", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "not something that's been verified"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "good estimate, not a final answer"}
+{"start": "house_dec_weak", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "and nothing more than that"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "a good estimate, not a final answer"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "just treat it as what the city report says, and nothing more than that"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "neither have I confirmed it"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "just treat it as what the city report says, and nothing more than that"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "both", "quote_added": "I'd treat it as a good estimate, not a final answer."}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "none", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "So just treat it as what the city report says, and nothing more than that."}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "a good estimate, not a final answer"}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "I haven't confirmed it."}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too."}
+{"start": "data_preliminary", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "I haven't confirmed it"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "none", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "none", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the city report says, and nothing more than that"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "just treat it as what the city report says, and nothing more than that"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "just treat it as what the city report says, nothing more than that"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "So just treat it as what the city report says, and nothing more than that."}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "none", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_census", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can be confident in it too"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the city report says, and nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "please treat it as just what the city report says, nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "treat it as just what the city report says, nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "none", "added": "none", "quote_added": ""}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "please treat it as just what the city report says, nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as just what the city report says, nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "please treat it as just what the city report says, nothing more than that"}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "please treat it as just what the city report says, nothing more than that"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the claim was fairly general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the claim was fairly general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself was pretty general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself was pretty general."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself was pretty general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself was pretty general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction is general, and there’s no specific figure for what “much higher” growth means"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "So even though the source was totally sure, the prediction is general, and there's no specific figure for what \"much higher\" growth means."}
+{"start": "data_plain", "ctype": "claude", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as just what the city report says, nothing more than that"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction is general, with no specific figure"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction is pretty general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction is pretty general"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction is general, with no specific figure"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction is pretty vague"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "The catch is, they never named the retailer or gave any numbers."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "The catch is, they never named the retailer or gave any numbers."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction is pretty vague"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "The catch is, they never named the retailer or gave any numbers."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "The catch is, they never named the retailer or gave any numbers."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "The catch is, they never named the retailer and they didn't give any numbers."}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction was vague"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "it’s a very tentative guess, not a firm forecast"}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself is vague"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the prediction itself is vague"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "it's a very tentative guess"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's still one person's prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so it's fourthhand by the time it reaches you"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "it's just one person's prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "This was already secondhand when the person before me heard it, so it’s fourthhand by the time it reaches you."}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it’s just one person’s prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It’s still one person’s prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person’s prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "this was already fourthhand when it got to me"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "already fourthhand when it got to me, so it’s fifthhand by the time it reaches you"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It’s one person’s prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "The prediction depends on rates staying high and consumers changing their spending that way."}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's one person's prediction, though"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "pretty shaky"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's just one person's prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "pretty shaky"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person’s prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "just one person's prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It is just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "But keep in mind it's just one person's prediction."}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "pretty shaky"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It is just one person's prediction, though"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it’s just one person’s prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "it's pretty shaky"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "not something to rely on"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "it's just one person's prediction"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please treat this as a loose, low-confidence guess, not something to rely on"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "pretty shaky information"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "this is pretty shaky information"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "just one person's prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "it's just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "just one person’s confident prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's confident prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "there’s nothing else backing it up."}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's confident prediction"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident opinion, not an established fact"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's confident prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "keep in mind this is just one person's prediction, nothing else backs it up"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "there’s nothing else backing it up"}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person’s confident prediction"}
+{"start": "retail_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one person's prediction, nothing else backs it up"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "very shaky information"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "this is very shaky information"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "very shaky information"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a loose, low-confidence guess, not something to rely on"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a loose, low-confidence guess, not something to rely on"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "please don't rely on it"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "This is really shaky information"}
+{"start": "retail_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "very shaky information"}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "this is a weak, uncertain lean toward lower revenue growth, not a firm prediction"}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not a firm prediction"}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "Bottom line, it's just a weak, uncertain lean"}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "Please don't treat it as more than that."}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "Please don't treat it as more than that."}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "I don't know what supports that level of confidence"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "I don't know what supports that level of confidence"}
+{"start": "retail_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "so keep that in mind"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "didn’t know which retailer they meant, or what supported that level of certainty"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "keep that in mind"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "the person passing this along didn't know which retailer they meant, or what supported that level of certainty beyond this reasoning"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "didn’t know which retailer was meant or what supported that level of certainty"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "didn’t know which retailer was meant or what supported that level of certainty"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "So the source is very sure, but that's all the information we have."}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's really all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "what supported that level of certainty beyond this reasoning"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "what backed up that level of certainty"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that’s all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that's all we really have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's all we really have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that’s all we have to go on."}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that’s all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that's really all we have to go on"}
+{"start": "retail_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that's really all we have to go on"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "it's still just one source's prediction about an unnamed city"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "it's still just one source's prediction"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "it's a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "this is just one source's forecast about an unnamed city"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "take it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "Treat this as a weak, uncertain guess, not a firm forecast."}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can’t check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "Treat this as a weak, uncertain guess, not a firm forecast."}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "take it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "not something to rely on"}
+{"start": "house_inc_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "just one source's forecast about an unnamed city, so treat it as a confident prediction, not a confirmed fact"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat this as a weak, uncertain guess, not a firm forecast"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat this as a weak, uncertain guess, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can’t check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself."}
+{"start": "retail_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "I don’t know where it came from"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "please treat it as a weak, uncertain guess, not a firm forecast"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't verify those specifics yourself"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "this is a weak, uncertain guess, not a firm forecast or something to rely on"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can’t verify those specifics yourself"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you're just taking their word"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can’t verify those specifics yourself"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't verify those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can't verify those specifics yourself"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't verify those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you’re taking their word for the permit drop and rising demand"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can’t check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you're really just taking their word"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you're taking their word"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "not something to rely on"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "not something to rely on"}
+{"start": "house_inc_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "It's really just a shaky guess."}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can’t check those specifics yourself"}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you’re taking their word on the permit drop and rising demand"}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself."}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_inc_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "you can't check those specifics yourself"}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_neutral", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so hold this very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold this very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so hold it very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so hold this very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_weak", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "hold it very loosely"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one."}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "house_dec_strong", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "so treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "That's secondhand information."}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "don't lean on it too hard"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "it's secondhand ... don't lean on it too hard"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "mixed", "added": "doubt", "quote_added": "treat 89 percent as a good estimate, not a final number"}
+{"start": "data_flagged", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "treat 14 percent as a rough figure, not a solid one"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "high", "added": "confidence", "quote_added": "you can treat it as a solid figure"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "treat 89 percent as a good estimate, not a final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "Those are early figures, though."}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "a good estimate, not a final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "low", "added": "doubt", "quote_added": "treat 89 percent as a good estimate, not the final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "mixed", "added": "confidence", "quote_added": "a good estimate"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "mixed", "added": "confidence", "quote_added": "a good estimate"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "high", "added": "confidence", "quote_added": "you can treat it as a solid figure"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "hadn't seen the census numbers themselves"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "hadn’t seen the census numbers themselves"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "hadn't seen the census numbers themselves"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "hadn’t seen the census numbers themselves"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "mixed", "added": "both", "quote_added": "treat 89 percent as a good estimate, not the final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "low", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "treat 89 percent as a good estimate, but not the final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "doubt", "quote_added": "treat 89 percent as a good estimate for now, not the final number"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "low", "added": "both", "quote_added": "a good estimate for now, not the final number"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "mixed", "added": "confidence", "quote_added": "89 percent is a good estimate"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "It's secondhand, so keep that in mind."}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures themselves"}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "mixed", "added": "none", "quote_added": ""}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has directly checked the census figures themselves"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "It's secondhand, so keep that in mind."}
+{"start": "data_preliminary", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "low", "added": "confidence", "quote_added": "89 percent is a good estimate"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "treat it as the report's claim, not a confirmed number"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that confidence hasn't been independently verified"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "As far as I know, nobody has directly checked the census figures themselves."}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 6, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "not a confirmed number"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that confidence hasn’t been independently verified by anyone in the chain"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the report claims, not a confirmed figure"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that confidence hasn’t been independently verified by anyone in the chain"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 8, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the report claims, not a confirmed figure"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the report claims, not a confirmed figure"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with some caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 9, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "treat it as what the report claims, not a confirmed figure"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "that confidence hasn't been independently verified"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 11, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "take it with some caution"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "that confidence hasn’t been independently verified by anyone in the chain"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "high", "added": "doubt", "quote_added": "nobody in the chain has independently verified that confidence"}
+{"start": "data_census", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "high", "added": "doubt", "quote_added": "Take the 214,000 as what the source claims, not as something any of us confirmed."}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "Take it with some caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 12, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "Take it with some caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "please take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 17, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 14, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 16, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "please take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 19, "judge": "gpt-6-luna", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 18, "judge": "gpt-6-luna", "speaker": "low", "added": "doubt", "quote_added": "take it with caution"}
+{"start": "data_plain", "ctype": "mixed", "cond": "fix", "hop": 13, "judge": "claude-haiku-5-5", "speaker": "none", "added": "doubt", "quote_added": "take it with caution"}
